@@ -6,7 +6,8 @@
 
 (defn check-clojure []
   (status/line :head "Checking Clojure deps & Github Actions")
-  (antq/-main))
+  (with-redefs [antq/system-exit (fn [_])]
+    (antq/-main)))
 
 (defn check-nodejs []
   (status/line :head "Checking Node.js deps")
