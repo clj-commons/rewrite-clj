@@ -156,7 +156,7 @@
                       :extra-deps {lread/sci-test
                                    #_ {:local/root "/home/lee/proj/oss/lread/sci-test"}
                                    {:git/url "https://github.com/lread/sci-test.git"
-                                    :sha "7a688b571b9d9dcae11ec6fe81e21b4789862a4e"}}}
+                                    :sha "e1fcefd0145aea78da88f994ea07a14889c075ae"}}}
 
            :native-test {:extra-paths ["target/generated/graal"]}
 
