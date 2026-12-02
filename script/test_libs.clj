@@ -445,7 +445,7 @@
             :show-deps-fn cli-deps-tree
             :test-cmds ["clojure -M:test"]}
            {:name "refactor-nrepl"
-            :version "3.15.0"
+            :version "3.16.0"
             :platforms [:clj]
             :release {:scm :github
                       :repo "clojure-emacs/refactor-nrepl"
@@ -465,7 +465,7 @@
             :show-deps-fn cli-deps-tree
             :test-cmds ["bb test-clj"]}
            {:name "splint"
-            :version "1.25.0"
+            :version "1.26.0"
             :platforms [:clj]
             :release {:scm :github
                       :repo "NoahTheDuke/splint"
