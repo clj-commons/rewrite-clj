@@ -192,6 +192,9 @@ image:lread.png[lread,role="left",width=250,link="https://github.com/lread"]
 == link:CHANGELOG.adoc[Changes]
 
 == Licences
+
+Copyright © 2013-2026 Yannick Scherer, rewrite-cljs code Copyright © 2015-2026 Magnus Rundberget, additional contributions © 2021-2026 Michiel Borkent and Lee Read.
+
 We honor the original MIT license from link:LICENSE[rewrite-clj v0].
 
 Code has been merged/adapted from:
