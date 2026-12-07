@@ -8,7 +8,7 @@
                            :sha "eace48e2e0fcc65a3986d696fb0b910fa5790a1c"}
         etaoin/etaoin {:mvn/version "1.1.44"}
         wevre/natural-compare {:mvn/version "0.0.10"}
-        com.github.liquidz/antq {:git/sha "d6ad02910e73744f096bdfd012e7651a299951c2"}
+        com.github.liquidz/antq {:git/sha "b9ba070f60ab126279f35dd88e05d64bfa458f2c"}
         io.github.babashka/neil {:git/tag "v0.3.71" :git/sha "78e11f7"}}
  :tasks {;; setup
          :requires ([clojure.string :as string]
